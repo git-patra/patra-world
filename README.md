@@ -1,6 +1,6 @@
 # Patra’s After Hours
 
-Anugrah Patra’s static portfolio: an explorable isometric world, a visible professional timeline, seven detailed work stories, and a playable Football Penalty game. Dark autumn/Halloween theme. English content.
+Anugrah Patra’s static portfolio: an explorable isometric world, a visible professional timeline, eight detailed work stories, and a playable Football Penalty game. Dark autumn/Halloween theme. English content.
 
 Production deployment uses the existing VPS Caddy to serve static releases; see docs/DEPLOYMENT.md. The original `../patra-portfolio` repository remains the earlier option and is not modified by this project.
 

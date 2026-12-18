@@ -207,6 +207,7 @@ export function createWorld(canvas, { stations, onNear = () => {}, onSelect = ()
       }
       ctx.save(); ctx.translate(0, 3); cube(w + 4, 7, '#6f5654', '#503d49', '#96715e'); ctx.restore();
       const palettes = {
+        bookshop: ['#aa7960', '#7b544b', '#dcba86'],
         arcade: ['#8e638b', '#604468', '#bd8c9b'], chat: ['#c19a88', '#8b707c', '#d1a791'],
         fintech: ['#b09b85', '#7a7183', '#bca98e'], coffee: ['#c17c51', '#8a5445', '#daa16a'],
         erp: ['#998b9a', '#645c79', '#b1a0a6'], pos: ['#a06e78', '#714859', '#c79591'],
@@ -216,7 +217,13 @@ export function createWorld(canvas, { stations, onNear = () => {}, onSelect = ()
       cube(w, h, ...colors);
       // Every facade is drawn in its own perspective plane.
       facade(w, h, 'left', () => {
-        if (station.id === 'jajaneun') {
+        if (station.id === 'bookshop') {
+          plaque(2, 3, w - 4, 'BOOKS');
+          rounded(4, 18, w - 8, 17, 1, '#513d42');
+          const bindings = ['#d98c66', '#d8be81', '#8297ae', '#c4838b'];
+          bindings.forEach((color, i) => rounded(6 + i * 6, 20 + i % 2 * 3, 5, 13 - i % 2 * 3, 1, color));
+          line([[4, 34], [w - 4, 34]], '#e1ad77', 2);
+        } else if (station.id === 'jajaneun') {
           rounded(3, 6, w - 6, 15, 1, '#542d31');
           for (let j = 0; j < 3; j++) {
             rounded(6 + j * 7, 12, 5, 8, 1, '#d3582c'); rounded(6 + j * 7, 10, 5, 3, 1, '#d8ac74');
@@ -281,6 +288,13 @@ export function createWorld(canvas, { stations, onNear = () => {}, onSelect = ()
             for (let k = 0; k < 5; k++) polygon([[k * w / 5, 17], [(k + 1) * w / 5, 17], [(k + 1) * w / 5, 21], [k * w / 5, 21]], k % 2 ? '#f0cda3' : '#bd5d3d');
           });
         }
+        if (station.id === 'bookshop') {
+          // Open book above the ridge, with a dark spine and gold-edged pages.
+          polygon([[-17,-h-48],[-6,-h-47],[0,-h-43],[0,-h-29],[-8,-h-33],[-17,-h-34]], '#ffdda4', '#996953');
+          polygon([[0,-h-43],[7,-h-47],[17,-h-48],[17,-h-34],[7,-h-33],[0,-h-29]], '#e5be87', '#996953');
+          line([[-13,-h-43],[-6,-h-41]], '#b48760');
+          line([[5,-h-40],[13,-h-43]], '#b48760');
+        }
         if (station.id === 'chat') {
           rounded(-12, -h - 46, 25, 17, 6, '#ead4e2', '#715071'); polygon([[-6, -h - 30], [-8, -h - 23], [2, -h - 30]], '#ead4e2');
           for (let k = 0; k < 3; k++) ellipse(-6 + k * 6, -h - 38, 1.5, 1.5, '#7f5879');
@@ -332,10 +346,10 @@ export function createWorld(canvas, { stations, onNear = () => {}, onSelect = ()
     for (const station of stations) {
       const p = project(station.x, station.y);
       const active = station.id === hovered || station.id === near || station.id === destination;
-      const heights = { arcade: 112, chat: 110, fintech: 110, coffee: 95, erp: 105, pos: 110, jajaneun: 78 };
+      const heights = { bookshop: 106, arcade: 112, chat: 110, fintech: 110, coffee: 95, erp: 105, pos: 110, jajaneun: 78 };
       const x = camera.x + p.x * camera.scale;
       const y = camera.y + (p.y - heights[station.id]) * camera.scale;
-      const shortNames = { arcade: 'Games', chat: 'Messaging', fintech: 'Fintech', coffee: 'Invoicing', erp: 'ERP', pos: 'Oren POS', jajaneun: 'Jajaneun' };
+      const shortNames = { bookshop: 'Bookshop', arcade: 'Games', chat: 'Messaging', fintech: 'Fintech', coffee: 'Invoicing', erp: 'ERP', pos: 'Oren POS', jajaneun: 'Jajaneun' };
       const text = shortNames[station.id] || station.name;
       ctx.font = `${active ? '600' : '500'} ${compact ? 9 : 10}px "DM Sans", system-ui, sans-serif`;
       const labelWidth = ctx.measureText(text).width + 20;
