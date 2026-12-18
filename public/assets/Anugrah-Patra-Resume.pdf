@@ -1,38 +1,104 @@
 %PDF-1.3
+%‚„œ”
 1 0 obj
-<</PageMode/UseNone/Pages 2 0 R/Type/Catalog>>
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
 endobj
 2 0 obj
-<</Count 2/Kids [3 0 R 13 0 R]/Type/Pages>>
+<<
+/Count 2
+/Kids [ 3 0 R 13 0 R ]
+/Type /Pages
+>>
 endobj
 3 0 obj
-<</Annots [4 0 R 5 0 R 6 0 R 7 0 R 8 0 R]/Contents 9 0 R/MediaBox [ 0 0 595.2756 841.8898 ]/Parent 2 0 R/Resources <<
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R ]
+/Contents 9 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
 /Font 10 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>/Rotate 0/Trans <<
->>/Type/Page>>
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
 endobj
 4 0 obj
-<</A <<
+<<
+/A <<
 /S /URI
 /Type /Action
 /URI (mailto\072anugrahpatra\05624\100gmail\056com)
->>/Border [ 0 0 0 ]/Rect [ 215.031 741.0898 331.212 751.8898 ]/Subtype/Link/Type/Annot>>
+>>
+/Border [ 0 0 0 ]
+/Rect [ 215.031 741.0898 331.212 751.8898 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 5 0 obj
-<</A <</S/URI/Type/Action/URI (http://#)>>/Border [ 0 0 0 ]/Rect [ 48 728.0898 106.518 738.8898 ]/Subtype/Link/Type/Annot>>
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (http\072\057\057\043)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 48 728.0898 106.518 738.8898 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 6 0 obj
-<</A <</S/URI/Type/Action/URI (http://#)>>/Border [ 0 0 0 ]/Rect [ 113.862 728.0898 168.888 738.8898 ]/Subtype/Link/Type/Annot>>
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (http\072\057\057\043)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 113.862 728.0898 168.888 738.8898 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 7 0 obj
-<</A <</S/URI/Type/Action/URI (http://#)>>/Border [ 0 0 0 ]/Rect [ 48 715.7648 217.083 728.7648 ]/Subtype/Link/Type/Annot>>
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (http\072\057\057\043)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 48 715.7648 217.083 728.7648 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 8 0 obj
-<</Type/Annot/Subtype/Link/Rect [ 271.4883 426.7 335.0538 439 ]/Border [ 0 0 0 ]/A <</S/URI/URI (http://#)>>/P 3 0 R>>
+<<
+/Type /Annot
+/Subtype /Link
+/Rect [ 271.4883 426.7 335.0538 439 ]
+/Border [ 0 0 0 ]
+/A <<
+/S /URI
+/URI (https\072\057\057bookshop\056darmayudha\056net\057)
+>>
+/P 3 0 R
+>>
 endobj
 9 0 obj
-<</Length 9080>>
+<<
+/Length 9080
+>>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 .862745 .890196 .913725 RG
@@ -282,58 +348,120 @@ Q
 endstream
 endobj
 10 0 obj
-<</F1 11 0 R/F2 12 0 R>>
+<<
+/F1 11 0 R
+/F2 12 0 R
+>>
 endobj
 11 0 obj
-<</BaseFont/Helvetica/Encoding/WinAnsiEncoding/Name/F1/Subtype/Type1/Type/Font>>
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
 endobj
 12 0 obj
-<</BaseFont/Helvetica-Bold/Encoding/WinAnsiEncoding/Name/F2/Subtype/Type1/Type/Font>>
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
 endobj
 13 0 obj
-<</Annots [14 0 R 15 0 R]/Contents 16 0 R/MediaBox [ 0 0 595.2756 841.8898 ]/Parent 2 0 R/Resources <<
+<<
+/Annots [ 14 0 R 15 0 R ]
+/Contents 16 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
 /Font 10 0 R
 /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->>/Rotate 0/Trans <<
->>/Type/Page>>
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
 endobj
 14 0 obj
-<</A <</S/URI/Type/Action/URI (http://#)>>/Border [ 0 0 0 ]/Rect [ 111.4074 419.7298 168.2676 430.8898 ]/Subtype/Link/Type/Annot>>
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (http\072\057\057\043)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 111.4074 419.7298 168.2676 430.8898 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 15 0 obj
-<</A <</S/URI/Type/Action/URI (http://#)>>/Border [ 0 0 0 ]/Rect [ 127.9521 307.7298 188.4207 318.8898 ]/Subtype/Link/Type/Annot>>
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (http\072\057\057\043)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 127.9521 307.7298 188.4207 318.8898 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 16 0 obj
-<</Filter [ /ASCII85Decode /FlateDecode ]/Length 2340>>
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2340
+>>
 stream
 Gb!#]?$#!b(4FN4\50`\(@h/%oC5?bZ:iLhAADKW&,d\g!D8;>96M/\k/ZqQC]d6f:22/a7AZ/&M(DpQSU9e8MFT;54Spqk&:KH"k?F!0T;!WW*N)9PY;D9BS:9)YF[C-F"4nK6aVf=hcOXa`c`<!c4p:t(-k$3umtG'=.Aci?2-Jh\2/p/"<.XLlh#TN%h[KcR3?A%i\tiBh"g87=F8?qH)eohg@\q_G*a#Q^rCM(@b]ca#)J:R_ENXbbk`MThR(6!>#WmI4n+XEd2#bV$Dc_^*qUFj*S:5t7a8YT6a6j<S%G\2F2po;GbU)02R2LLgos(R5!p,ob[2rr/g[TYTRGJIZdsjT@B9VlaBM;c;UZm1`\c4G!q>/Q3(r,%qALQC&BddkQ[FY^jr6k*uYLa5uM^NJ\3ZcU)cfX;)5]`M'WTY"RT6Q[K%=dN>gqH&?q\X:.-S`:"YYHnB?=OVq=KHa:OV2cVnho<l6i>.`nm*6[Fo<.6#3G_06+pCRldjeqD;F6pkL$'U=0L5^b8E@T$YAeg6A#X-_!^_k+jukt&Df+'jnRsE/Lo++,$%T_odjRTm@`-W*msIcU1oJ%_=$h'<uFYF;l$t6hT2K`61<JoRrkpk8sP<N7>jKB@]aF9>!&^TQDrZ)Z^Om9rGKJmAuA)[j?dHR,IhW9%c$"BKPbZ<g.8JBV^r(GL:DC_!(ud"Ki!07ZWruJ8u`H"<3AXE`dkE;CU!jl4OriiO@kI,i6dPZFF.Zj\H)1p\%1.Irr=1Jd08!h^(jn0MJTQAE[;KT5nGa#XCNeeMk%h5!?j>\!%up6@2Ua5S#qk"-+[sIM0r#Kcg_<<*S?.h/@&AC$]Vp@HX`:o#Gr-2!U2Ik"5g>4Z2C*]B>JfIi0a!lXU:3K_dd+t26$8U,$#oJ_LR@QJ2"A2>(0mj/@6Rh*ER<)CJ\#LZ*31n/35#DVJIE@btlNHV#oO>YVuG</3uSLR;OnDS8C)c.$gMHZL=4I>c]J?-=9g]9JKYgCE>]?La%g=H]p\.qk7$]GJ8</WU.40O"?R*MF4dF!rbd/XYN>m7=Di-Z$gGG,j]Y,=JB\X.\=1+*!*E_]1k_!lE77>HGe2'+<$M_+iEf,(AZgca<N)88r,#nMo6;sOC`3\kIK)^[:Bi;p-G3N!M]\/MCX"lQBaJqF2h6=0<:&6,kKaT,3#XrC*V]SE,_d*H0mYqms?("hAs#llunR/jg&18<f'-eNG#M(XJN?p"(3_"W_aFR$/_V#J&H/]@FlqYZ?T[O*M+.s*Y<D;dQ`C:k^R9;:*Q-np8IMcr:#@;ln=(8"@GDJ(qf2h=Yng!HnJ=XWRjY_hLam.VX+]\\0qu@2[:9@bKUgb_3?o*X,!g_3JXM3`c,#tcV<CuRLS0N1<30QCr/TO5Pg"bV/+Ac:@B`5Q_85JXYMk`,S3n2m7_AZYM3$MFhnN%V8L/0]n]tK^]rl=[S/-(P_<:-bt^%Z[Ac-aS)SF]Pee$]\:DoP<O(%//`$M@k^QRL4.a]6Z]!-'o6:to)j_#j1,<EIT4WDu0hrIpb(o4$WHTkN/E)Kc7^iOnaZP?Is6+deqj>%&f!F(P\^M3433OIS)TMIZX+H&@m+O%J8>2K4cLKBu:=-adU*&.F12k!MMuOQpQ=2\Y![ZUJ;R;VBEc"o1eK0-T/o`/7jYpdt/T>;l%4M&O?(7m>V&kVl%XRQ^b%Y]>9E12`isQ0m3:5I](fmj\RsTe.MIrBt5jb0COZSU=<4Bqlk\r=1S[5h2!2[E&>D6!;;@$=!+p@W;R6@j7(E&4`+r)pLC"l[S]e(Na1ruph/Qm+c(`-hr>SJTc7#nDe^Lj@`/[;GsgB4k+EqDQE(O1QCFYDj!k3l3E$&%;DrC5_:Fnu&q>!8O3gD^ch?V?doGu1TE$#XBbF'ug'29WbugQ>[GatA6FqL$q6aUUZc%,l]OkUM==8gBWb1JRiX=V09l8_7agMbQ]FAfrnRh:l"s;W\?D1'_i:6mf'<Cr73+j``<p^.Ea4!UVXH3PnnUAXkSdp8U]]0,2TiM3)=2JVVX#?JQtLRgS4@N9+f&^s0<9dWj+6r*Sp)!V$&o,53QA%M%WV[YJ&HRkLOF1n!4<98plsBQ?0`5;t4`H@JX-??):MCP[Q<]7ql<'K;u>,dZ*Dp,6W&rM)iW0nBF)dU&J$"mGWk+5$aEWI&]^8As&QGWPO_IXnXD&.jl10r45EC^+8(7$VTr$Dd&X5etCi5PC]ho=JAtWIp3b@4@X2OT3Z;L4J<Em;6Lg(fBeR-%*8PPH?e.^n#^J1(mA>ip]]9JS_?JTqU$m(<4(:D;@XUqdK.^WKZ[e+asRLHPJ5?r>/ms4Ke~>
 endstream
 endobj
 17 0 obj
-<</Author (Anugrah Patra)/CreationDate (D\07220261117104804\05307\04700\047)/Creator (\050unspecified\051)/Keywords ()/ModDate (D\07220261117104804\05307\04700\047)/Producer (ReportLab PDF Library \055 \050opensource\051)/Subject (\050unspecified\051)/Title (Anugrah Patra \055 Backend \046 Full Stack Engineer)/Trapped/False>>
+<<
+/Author (Anugrah Patra)
+/CreationDate (D\07220261117104804\05307\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261117104804\05307\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (\050unspecified\051)
+/Title (Anugrah Patra \055 Backend \046 Full Stack Engineer)
+/Trapped /False
+>>
 endobj
 xref
 0 18
-0000000000 65535 f
-0000000010 00000 n
-0000000075 00000 n
-0000000137 00000 n
-0000000370 00000 n
-0000000559 00000 n
-0000000701 00000 n
-0000000848 00000 n
-0000000990 00000 n
-0000001127 00000 n
-0000010263 00000 n
-0000010307 00000 n
-0000010407 00000 n
-0000010512 00000 n
-0000010731 00000 n
-0000010881 00000 n
-0000011031 00000 n
-0000013467 00000 n
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000149 00000 n 
+0000000391 00000 n 
+0000000585 00000 n 
+0000000750 00000 n 
+0000000920 00000 n 
+0000001085 00000 n 
+0000001274 00000 n 
+0000010406 00000 n 
+0000010450 00000 n 
+0000010558 00000 n 
+0000010671 00000 n 
+0000010899 00000 n 
+0000011072 00000 n 
+0000011245 00000 n 
+0000013678 00000 n 
 trailer
-<</Size 18/Root 1 0 R/Info 17 0 R/ID [ <0aafbe25ad3a63f8bf22387f7fd35be1> <0aafbe25ad3a63f8bf22387f7fd35be1> ]>>
+<<
+/Size 18
+/Root 1 0 R
+/Info 17 0 R
+/ID [ <0aafbe25ad3a63f8bf22387f7fd35be1> <0aafbe25ad3a63f8bf22387f7fd35be1> ]
+>>
 startxref
-13814
+14033
 %%EOF
