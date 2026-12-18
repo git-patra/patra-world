@@ -4,7 +4,8 @@ const places=[
    id:'bookshop', name:'Darmayudha School Bookshop', short:'School commerce · Darmayudha',
    type:'bookshop', x:7, y:15, color:'#e7b876', icon:'▤', tag:'SCHOOL COMMERCE',
    title:'Darmayudha School Bookshop', description:'Registration, book reservations, and payments for a school bookshop.',
-   highlights:['Go + React','PostgreSQL','Xendit'], note:'Illustrative checkout using a sample book order.'
+   highlights:['Go + React','PostgreSQL','Xendit'], note:'Illustrative checkout using a sample book order.',
+   link:'https://bookshop.darmayudha.net/', linkText:'Visit Darmayudha School Bookshop'
  },
  {id:'arcade',name:'The Arcade',short:'Play & real-time',type:'arcade',x:4,y:4,color:'#b59bf3',icon:'✧',tag:'INTERACTIVE SYSTEMS',title:'Small interactions.\nThoughtful engineering.',description:'A playful corner for responsive interfaces, real-time services, and the little details that make a product feel alive.',highlights:['Go services','WebSocket sync','React interfaces'],note:'Playable portfolio demo: Football Penalty. Four fixed corner target zones; no live game service.',link:null},
  {id:'chat',name:'Signal Station',short:'Conversations, connected',type:'chat',x:10,y:3,color:'#7fbbe0',icon:'◌',tag:'REAL-TIME COMMUNICATION',title:'Keeping conversations\nmoving.',description:'Real-time messaging and connected services, from event delivery to the infrastructure behind every conversation.',highlights:['OpenIM + WebSocket','gRPC + Kafka','Connected services'],note:'Scripted conversation preview. Messages stay in this browser.',link:'https://bbge.im/',linkText:'Visit BBGE'},
