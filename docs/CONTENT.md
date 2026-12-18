@@ -6,13 +6,13 @@ English copy for the exploration concept. These descriptions are content proposa
 
 **Hi, I’m Patra. Welcome to my world.**
 
-I’m Anugrah Patra, a software engineer based in Bandung, Indonesia. I build real-time products, financial integrations, and the systems behind everyday business. Explore seven places to see what I do.
+I’m Anugrah Patra, a software engineer based in Jakarta, Indonesia. I build real-time products, financial integrations, and the systems behind everyday business. Explore seven places to see what I do.
 
-- **7+ years** of experience.
+- **5+ years** of experience.
 - Backend, frontend, and distributed systems; end-to-end delivery.
 - Core tools: Go, Java, Node.js, TypeScript, React, and PostgreSQL.
 - Primary contact: [Let’s talk on LinkedIn](https://www.linkedin.com/in/anugrah-patra-7156a61a8/).
-- CV: `assets/Anugrah-Patra-Resume.pdf`, generated from this repository's `scripts/generate_resume.py`.
+- CV: `assets/Anugrah-Patra-Resume.pdf`, copied from the latest supplied PDF.
 
 ## 1. The Arcade
 
@@ -34,7 +34,7 @@ Keeping conversations moving through messaging services and connected systems.
 
 - OpenIM and WebSocket for messaging integrations.
 - gRPC and Kafka for service communication.
-- Ethereum and Solana wallet-flow integration experience.
+- Ethereum wallet, transaction, and smart-contract integration through Alchemy APIs.
 
 Context: PT Citra International Digital. A sample conversation must be labeled **local simulation**; it does not send messages or connect to a live messaging backend.
 
@@ -116,7 +116,7 @@ These are selected snapshots, not an automatically updating feed. Instagram embe
 
 Content was read from the existing portfolio’s `src/App.jsx`, `scripts/generate_resume.py`, `README.md`, and `docs/asset-sources.md`. The new project must copy required assets without editing that repository. BRI integration and Kopi Kenangan customization were also explicitly supplied by the user.
 
-The CV was revised on 20 October 2026 using the user-supplied original resume and explicit follow-up details. Its source is now `scripts/generate_resume.py`, with the reviewed PDF published at `public/assets/Anugrah-Patra-Resume.pdf`. Following feedback that the first revision was too brief, the two-page version restores the original technical skills and expands concrete contributions, including chat applications, Ethereum integration through Alchemy, end-to-end browser mini-games, and a shared design system. Technologies are associated with specific employers only where supported by the original CV or user details. It omits Texas Poker, Solana, and employer project links. Its only hyperlinks are `https://patraworld.site/` and `https://orenpos.store/`. The original source PDF and earlier portfolio repository are preserved.
+The supplied two-page PDF is the source for the current profile and downloadable CV. It includes email, LinkedIn, Patra World, and Oren POS links.
 
 Existing reusable assets include partner logos, Oren POS screenshots, and three curated Jajaneun thumbnails. Preserve source notes and font licenses when copying. No private project metrics, client screenshots, results, awards, or additional employers should be invented.
 
