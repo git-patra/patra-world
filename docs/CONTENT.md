@@ -8,7 +8,7 @@ English copy for the exploration concept. These descriptions are content proposa
 
 I’m Anugrah Patra, a software engineer based in Jakarta, Indonesia. I build real-time products, financial integrations, and the systems behind everyday business. Explore seven places to see what I do.
 
-- **5+ years** of experience.
+- **6+ years** of experience.
 - Backend, frontend, and distributed systems; end-to-end delivery.
 - Core tools: Go, Java, Node.js, TypeScript, React, and PostgreSQL.
 - Primary contact: [Let’s talk on LinkedIn](https://www.linkedin.com/in/anugrah-patra-7156a61a8/).
@@ -108,7 +108,8 @@ These are selected snapshots, not an automatically updating feed. Instagram embe
 
 ## Experience and source provenance
 
-- PT Citra International Digital — Full Stack Engineer — November 2025–present.
+- Darmayudha School Bookshop — Freelance Software Engineer — November 2026–present.
+- PT Citra International Digital — Full Stack Engineer — November 2025–November 2026.
 - Paper.id — Backend Engineer — January 2023–October 2025.
 - PT Eigen Tri Mathema — Senior Backend Developer — January 2021–January 2023.
 - Freelance — Web Developer — April–December 2020.
@@ -116,7 +117,7 @@ These are selected snapshots, not an automatically updating feed. Instagram embe
 
 Content was read from the existing portfolio’s `src/App.jsx`, `scripts/generate_resume.py`, `README.md`, and `docs/asset-sources.md`. The new project must copy required assets without editing that repository. BRI integration and Kopi Kenangan customization were also explicitly supplied by the user.
 
-The supplied two-page PDF is the source for the current profile and downloadable CV. It includes email, LinkedIn, Patra World, and Oren POS links.
+The supplied two-page PDF is the source for the current profile and downloadable CV. It lists email, LinkedIn, Patra World, and Oren POS.
 
 Existing reusable assets include partner logos, Oren POS screenshots, and three curated Jajaneun thumbnails. Preserve source notes and font licenses when copying. No private project metrics, client screenshots, results, awards, or additional employers should be invented.
 
